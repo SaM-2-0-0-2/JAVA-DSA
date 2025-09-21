@@ -1,0 +1,19 @@
+1. Pointer based techniques
+2. Pointers moving at different speeds
+3. Sliding Window
+5. Backtracking
+6. Subsets
+7. Sorting
+8. Intervals
+9. Variations on binary search
+10. Breadth-First Search
+11. Depth-First Search
+12. Topological sort
+13. Dequeues
+14. Trie
+15. Two instances of the same data structure
+16. Bit manipulation
+17. Top ‘K’ Elements
+18. K-way merge
+19. Rolling hash
+20. How to learn data structures and algorithms

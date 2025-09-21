@@ -1,0 +1,93 @@
+Sorting
+---------------
+Selection Sort
+Insertion Sort
+Bubble Sort
+Merge Sort
+Quick Sort
+Heap Sort
+Radix Sort
+
+Heap
+---------------
+Min Heap
+Max Heap
+
+Searching
+--------------
+Linear Search
+Binary Search
+
+Recursion
+--------------
+Factorial of a number
+Tower of Hanoi
+Fibonacci Series
+String Reversal using recursion
+
+Array
+--------------
+Reverse an array
+Rotate array left
+Rotate array right
+Matrix multiplication
+Transpose of a matrix
+Rotate matrix by 90
+
+
+Queue
+---------------
+Normal queue implementation using both array and LL
+Double ended queue (deque) implementation using both array and LL
+Circular queue implementation using both array and LL
+
+Linked List
+---------------
+Singly linked list implementation
+Doubly linked list
+
+String
+---------------
+Valid anagram
+String Reversal
+Longest Substring without repeating characters (Sliding Window approach)
+LCS
+
+Tree
+---------------
+Binary tree - preorder traversal, inorder traversal, postorder traversal
+Binary Search Tree - insert, search(Depth First Search), delete
+Balanced Binary Tree
+Breadth First Search
+
+
+Greedy
+---------------
+Fractional Knapsack Problem
+Prim's Algorithm
+Kruskal's Algorithm
+
+Dynamic Programming
+---------------
+Maximum subarray sum
+0/1 Knapsack Problem
+Dijkstra's algorithm
+Coin Exchange Problem
+
+Backtracking
+---------------
+String Permutations
+N Queens
+Rat in a Maze
+15 puzzle problem
+Sudoku Solver
+Subset Sum
+
+Graph
+---------------
+Dijkstra's Algorithm
+Prim's Algorithm
+Kruskal's Algorithm
+Bellman Ford Algorithm
+Floyd Warshall's Algorithm
+
