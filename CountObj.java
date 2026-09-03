@@ -6,7 +6,7 @@ public class CountObj{
 
 	public static void main(String[] args){
 		for(int i=0; i<=5; i++){
-			CountObj co = new CountObj();
+			new CountObj();
 		}
 		System.out.println(CountObj.object_counter);
 	}
